@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #F8F8FB;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    text-align: center;
+
+    /* Pink Glow */
+    background: radial-gradient(circle,
+            rgba(236,22,140,0.18) 0%,
+            rgba(248,248,251,1) 55%);
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card h1{
+    font-size: 65px;
+    margin-bottom: 20px;
+    font-weight: 700;
+
+    background: linear-gradient(90deg,#4F46F8 0%,#8B2CF5 50%,#EC168C 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.card p{
+    font-size: 20px;
+    color: #5F6778;
+    line-height: 1.6;
+}
+
+.buttons{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.buttons input{
+    width: 320px;
+    padding: 18px 20px;
+    border: 1px solid #D8DCE5;
+    border-radius: 10px;
+    background: #fff;
+    font-size: 16px;
+    outline: none;
+}
+
+.buttons input::placeholder{
+    color: #9CA3AF;
+}
+
+.buttons button{
+    padding: 18px 35px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 17px;
+    font-weight: 600;
+    color: white;
+
+    background: linear-gradient(90deg,#6A3EF8,#8A1FFF);
+    transition: .3s;
+}
+
+.buttons button:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(106,62,248,.35);
+}
+
+#last{
+    margin-top: 60px;
+    color: #7A8191;
+    font-size: 16px;
+}
+
+.success-alert {
+    background-color: #e6f9ed; /* Halka green background */
+    color: #137333;            /* Dark green text color */
+    border: 1px solid #c4eed0; /* Light green border */
+    padding: 15px 30px;
+    border-radius: 10px;       /* Rounded corners jo aap ke input field jaise hain */
+    font-size: 16px;
+    font-weight: 500;
+    margin-top: 15px;
+    text-align: center;
+    width: 100%;
+    max-width: 450px;          /* Takay box ki width limited rahay */
+}
